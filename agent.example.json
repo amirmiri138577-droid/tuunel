@@ -1,0 +1,8 @@
+{
+  "railwayHost": "YOUR_TCP_PROXY_DOMAIN",
+  "railwayPort": 12345,
+  "token": "CHANGE_THIS_TO_A_LONG_RANDOM_SECRET",
+  "targetHost": "127.0.0.1",
+  "targetPort": 2087,
+  "reconnectMs": 3000
+}

@@ -1,0 +1,14 @@
+[Unit]
+Description=Railway reverse TCP tunnel agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/railway-tunnel
+ExecStart=/usr/bin/node /opt/railway-tunnel/agent.js
+Restart=always
+RestartSec=3
+User=root
+
+[Install]
+WantedBy=multi-user.target

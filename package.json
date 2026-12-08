@@ -1,0 +1,8 @@
+{
+  "name": "railway-reverse-tcp-tunnel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Authenticated reverse TCP tunnel with a Railway bridge and VPS agent",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"}
+}
